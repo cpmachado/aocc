@@ -1,0 +1,10 @@
+--style=attach
+--indent=force-tab=8
+--align-pointer=name
+--pad-header
+--unpad-paren
+--max-code-length=79
+--break-after-logical
+--lineend=linux
+--suffix=none
+--convert-tabs

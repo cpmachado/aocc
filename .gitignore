@@ -1,0 +1,5 @@
+/aocc
+*.o
+/build
+*.input
+/config.h
