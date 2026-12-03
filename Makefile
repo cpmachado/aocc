@@ -2,7 +2,7 @@
 
 include config.mk
 
-SRC = aocc.c util.c day01.c cmp.c
+SRC = aocc.c util.c cmp.c day01.c day02.c
 OBJ = ${SRC:.c=.o}
 
 all: options aocc
