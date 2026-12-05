@@ -17,11 +17,18 @@ int day01(FILE *input, int part);
 
 int day02(FILE *input, int part);
 
+int day03(FILE *input, int part);
+
+static int (*days[])(FILE *, int) = {
+	day01,
+	day02,
+	day03
+};
+
 int
 main(int argc, char *argv[]) {
 	int part = DEFAULT_PART;
 	int day = DEFAULT_DAY;
-	int res = 0;
 	char *input = DEFAULT_INPUT;
 	FILE * f;
 	int opt;
@@ -37,7 +44,7 @@ main(int argc, char *argv[]) {
 			break;
 		case 'd':
 			day = atoi(optarg);
-			if (day < 1 || day > 2) {
+			if (day < 1 || day > 3) {
 				fprintf(stderr, "invalid day '%s'\n", optarg);
 				exit(1);
 			}
@@ -55,22 +62,12 @@ main(int argc, char *argv[]) {
 		input = argv[optind];
 	}
 
-
 	if (!(f = fopen(input, "r"))) {
 		fprintf(stderr, "fopen: %s", strerror(errno));
 		exit(1);
 	}
 
-	switch (day) {
-	case 1:
-		res = day01(f, part);
-		break;
-	case 2:
-		res = day02(f, part);
-		break;
-	}
-
-	if (res) {
+	if (days[day-1](f, part)) {
 		fclose(f);
 		exit(1);
 	}
