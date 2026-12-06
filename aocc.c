@@ -19,10 +19,13 @@ int day02(FILE *input, int part);
 
 int day03(FILE *input, int part);
 
+int day04(FILE *input, int part);
+
 static int (*days[])(FILE *, int) = {
 	day01,
 	day02,
-	day03
+	day03,
+	day04
 };
 
 int
@@ -44,7 +47,7 @@ main(int argc, char *argv[]) {
 			break;
 		case 'd':
 			day = atoi(optarg);
-			if (day < 1 || day > 3) {
+			if (day < 1 || day > 4) {
 				fprintf(stderr, "invalid day '%s'\n", optarg);
 				exit(1);
 			}
