@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-#include "cmp.h"
 
 /* puzzle input are 20k chars, this is two powers 2 bigger */
 #define MAXLEN 65537

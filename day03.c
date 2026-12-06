@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-#include "cmp.h"
 
 
 /* Puzzle input is just 141 side */

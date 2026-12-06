@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-#include "cmp.h"
 
 
 static const char order[] =  "roygbv";
